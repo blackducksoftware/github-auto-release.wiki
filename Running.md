@@ -11,7 +11,7 @@ You have four types of choices to select artifacts to release.
 4. Default
   * If you don't specify any of the previous parameters, the script will look for files following this convention by default: _repo-name-release-version.zip_ OR _repo-name-release-version.tar_. If neither is found, no files will be attached, and script will end benignly. 
 
-* If at anytime a parameters are passed to find a file and more than one file is found, the script will error out. This is to prevent attachment of incorrect files. 
+If at anytime a parameters are passed to find a file and more than one file is found, the script will error out. This is to prevent attachment of incorrect files. 
 
 # Available Parameters and Overrides
 * Required:
