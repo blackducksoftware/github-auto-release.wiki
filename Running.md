@@ -4,6 +4,7 @@ To run as a build step in Jenkins (or anything similar):
 `
 #!/bin/bash
 wget -L "https://github.com/blackducksoftware/github-auto-release/releases/download/1.0.0/github_auto_release.sh" 
+
 chmod 777 github_auto_release.sh
 ./github_auto_release.sh
 `
