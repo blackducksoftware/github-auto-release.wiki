@@ -1,3 +1,4 @@
+
 #Selecting Artifacts
 
 You have four types of choices to select artifacts to release. 
